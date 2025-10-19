@@ -1,0 +1,30 @@
+# NetBeans / Ant / Java ignores
+nbproject/private/
+build/
+dist/
+# IDE files
+*.iml
+*.ipr
+*.iws
+.vscode/
+/.idea/
+# OS files
+.DS_Store
+Thumbs.db
+# Java
+*.class
+target/
+# JARs and libs (keep your libs folder if you want, but avoid committing large binaries)
+lib/*.jar
+# Tools and downloads
+/tools/
+# local properties
+nbproject/private/private.properties
+# logs
+*.log
+# temporary files
+*.tmp
+# avoid committing database credentials
+src/DB/DBConnection.java
+# If you prefer to commit DBConnection make sure to remove the src/DB/DBConnection.java line above
+# and add a template config instead.
